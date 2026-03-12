@@ -1,0 +1,201 @@
+{
+  "category": "cybersecurity",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "cs_001",
+      "question": "Apa itu Malware?",
+      "options": [
+        "Software yang membantu keamanan komputer",
+        "Perangkat lunak berbahaya yang dirancang untuk merusak atau mengakses sistem tanpa izin",
+        "Protokol jaringan yang aman",
+        "Bahasa pemrograman untuk keamanan"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "Malware (Malicious Software) adalah perangkat lunak apa pun yang dirancang untuk menyebabkan kerusakan pada komputer, server, atau jaringan."
+    },
+    {
+      "id": "cs_002",
+      "question": "Apa perbedaan utama antara Virus dan Worm komputer?",
+      "options": [
+        "Virus lebih berbahaya dari Worm",
+        "Virus membutuhkan file host untuk menyebar, Worm dapat menyebar sendiri melalui jaringan",
+        "Worm lebih kecil ukurannya dari Virus",
+        "Keduanya persis sama"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "Virus memerlukan file host (program yang terinfeksi) untuk menyebar dan memerlukan interaksi pengguna. Worm dapat mereplikasi dan menyebar secara mandiri melalui jaringan."
+    },
+    {
+      "id": "cs_003",
+      "question": "Apa itu Phishing?",
+      "options": [
+        "Teknik enkripsi data yang kuat",
+        "Serangan siber dengan menipu korban agar memberikan informasi sensitif melalui email/website palsu",
+        "Software antivirus generasi baru",
+        "Metode backup data yang aman"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "Phishing adalah serangan social engineering di mana penyerang menyamar sebagai entitas terpercaya untuk mencuri kredensial, data kartu kredit, dll."
+    },
+    {
+      "id": "cs_004",
+      "question": "Apa fungsi utama Firewall?",
+      "options": [
+        "Mempercepat koneksi internet",
+        "Menyimpan password secara aman",
+        "Memantau dan mengontrol lalu lintas jaringan berdasarkan aturan keamanan",
+        "Mengenkripsi file di hard drive"
+      ],
+      "correct_index": 2,
+      "difficulty": "easy",
+      "explanation": "Firewall adalah sistem keamanan jaringan yang memantau dan mengontrol lalu lintas jaringan masuk dan keluar berdasarkan aturan keamanan yang telah ditetapkan."
+    },
+    {
+      "id": "cs_005",
+      "question": "Apa itu Ransomware?",
+      "options": [
+        "Antivirus berbayar",
+        "Malware yang mengenkripsi file korban dan meminta tebusan untuk mendekripsinya",
+        "Software untuk melindungi data",
+        "Sistem backup otomatis"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "Ransomware adalah jenis malware yang mengenkripsi file korban, membuat data tidak dapat diakses, lalu meminta pembayaran tebusan (ransom) untuk kunci dekripsi."
+    },
+    {
+      "id": "cs_006",
+      "question": "Apa kepanjangan dari HTTPS dan apa kelebihannya dibanding HTTP?",
+      "options": [
+        "HyperText Transfer Protocol Secure — mengenkripsi komunikasi antara browser dan server",
+        "High Transfer Text Protocol Safe — lebih cepat dari HTTP",
+        "Hidden Text Transfer Protocol System — menyembunyikan konten website",
+        "HyperText Transfer Protocol Standard — versi standar dari HTTP"
+      ],
+      "correct_index": 0,
+      "difficulty": "medium",
+      "explanation": "HTTPS (HyperText Transfer Protocol Secure) menggunakan TLS/SSL untuk mengenkripsi komunikasi, sehingga data tidak dapat dibaca oleh pihak ketiga (man-in-the-middle)."
+    },
+    {
+      "id": "cs_007",
+      "question": "Apa itu Zero-Day Vulnerability?",
+      "options": [
+        "Bug yang sudah diperbaiki sejak hari pertama",
+        "Kerentanan keamanan yang belum diketahui oleh vendor/pembuat software, sehingga belum ada patch",
+        "Serangan yang hanya berlangsung 24 jam",
+        "Celah keamanan yang sangat mudah diperbaiki"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Zero-Day adalah kerentanan yang belum diketahui oleh vendor (sehingga 'zero days' untuk memperbaikinya). Sangat berbahaya karena belum ada patch yang tersedia."
+    },
+    {
+      "id": "cs_008",
+      "question": "Apa itu Multi-Factor Authentication (MFA)?",
+      "options": [
+        "Password dengan panjang minimal 10 karakter",
+        "Metode autentikasi yang memerlukan dua atau lebih verifikasi (password + kode OTP/biometrik)",
+        "Login menggunakan beberapa akun sekaligus",
+        "Sistem yang memblokir login setelah 3 percobaan gagal"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "MFA menggunakan dua atau lebih faktor: sesuatu yang Anda ketahui (password), sesuatu yang Anda miliki (HP/token), atau sesuatu yang Anda adalah (sidik jari)."
+    },
+    {
+      "id": "cs_009",
+      "question": "Apa itu SQL Injection?",
+      "options": [
+        "Cara mengoptimalkan query database",
+        "Serangan yang menyisipkan kode SQL berbahaya ke input aplikasi untuk memanipulasi database",
+        "Metode migrasi database yang aman",
+        "Teknik enkripsi untuk database"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "SQL Injection terjadi ketika input pengguna tidak divalidasi dan disisipkan langsung ke query SQL, memungkinkan penyerang membaca, memodifikasi, atau menghapus data database."
+    },
+    {
+      "id": "cs_010",
+      "question": "Apa perbedaan Enkripsi Simetris dan Asimetris?",
+      "options": [
+        "Enkripsi Simetris lebih lambat dari Asimetris",
+        "Simetris menggunakan satu kunci untuk enkripsi dan dekripsi; Asimetris menggunakan sepasang kunci (publik dan privat)",
+        "Asimetris hanya untuk file, Simetris hanya untuk jaringan",
+        "Keduanya menggunakan algoritma yang sama"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Enkripsi Simetris (AES) menggunakan satu kunci yang sama. Asimetris (RSA) menggunakan public key untuk enkripsi dan private key untuk dekripsi — dasar dari HTTPS."
+    },
+    {
+      "id": "cs_011",
+      "question": "Apa itu DDoS Attack?",
+      "options": [
+        "Serangan yang mencuri data dengan sangat cepat",
+        "Serangan yang membanjiri server dengan traffic dari banyak sumber sehingga server tidak bisa melayani pengguna",
+        "Virus yang menghapus file sistem operasi",
+        "Teknik hacking untuk bypass firewall"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "DDoS (Distributed Denial of Service) menggunakan banyak komputer (botnet) untuk membanjiri server dengan request, menyebabkan server overload dan tidak dapat diakses."
+    },
+    {
+      "id": "cs_012",
+      "question": "Apa yang dimaksud dengan 'Principle of Least Privilege'?",
+      "options": [
+        "Administrator memiliki akses ke semua sistem",
+        "Pengguna/sistem hanya diberikan akses minimum yang diperlukan untuk melakukan tugas mereka",
+        "Password harus pendek agar mudah diingat",
+        "Semua pengguna memiliki hak yang sama"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "PoLP adalah prinsip keamanan di mana setiap entitas hanya mendapat akses minimum yang diperlukan. Ini membatasi kerusakan jika akun atau sistem tersebut dikompromikan."
+    },
+    {
+      "id": "cs_013",
+      "question": "Apa itu Social Engineering dalam konteks keamanan siber?",
+      "options": [
+        "Teknik mengoptimalkan media sosial",
+        "Manipulasi psikologis terhadap orang untuk mendapatkan informasi atau akses yang tidak sah",
+        "Algoritma AI untuk memfilter konten berbahaya",
+        "Metode enkripsi berbasis perilaku manusia"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "Social Engineering mengeksploitasi psikologi manusia (kepercayaan, ketakutan, urgensi) daripada celah teknis. Phishing adalah contoh paling umum."
+    },
+    {
+      "id": "cs_014",
+      "question": "Apa itu Penetration Testing (Pentest)?",
+      "options": [
+        "Tes performa kecepatan jaringan",
+        "Serangan siber ilegal",
+        "Simulasi serangan siber yang diotorisasi untuk mengidentifikasi kerentanan keamanan sistem",
+        "Proses instalasi antivirus"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "Penetration Testing adalah simulasi serangan siber yang dilakukan oleh ethical hacker dengan izin untuk menemukan kerentanan sebelum penyerang jahat menemukannya."
+    },
+    {
+      "id": "cs_015",
+      "question": "Algoritma enkripsi AES-256 menggunakan kunci sepanjang berapa bit?",
+      "options": [
+        "128 bit",
+        "192 bit",
+        "256 bit",
+        "512 bit"
+      ],
+      "correct_index": 2,
+      "difficulty": "hard",
+      "explanation": "AES-256 menggunakan kunci 256-bit. Semakin panjang kunci, semakin kuat enkripsinya. AES-256 dianggap tidak dapat dipecahkan dengan teknologi saat ini."
+    }
+  ]
+}

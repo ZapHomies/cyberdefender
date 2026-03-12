@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cx5wp8dj2mcqu"]
+
+[ext_resource type="Script" uid="uid://dtffn011jwjtr" path="res://src/levels/base_level.gd" id="1_baselevel"]
+[ext_resource type="Script" uid="uid://u3dkp1qwq7xv" path="res://src/entities/player/player.gd" id="2_player"]
+[ext_resource type="Script" uid="uid://b2iugkqjwq4jm" path="res://src/ui/hud/hud.gd" id="3_hud"]
+[ext_resource type="SpriteFrames" uid="uid://bqfy32l4n8v44" path="res://assets/sprites/characters/guardian/guardian_frames.tres" id="3_wbbl4"]
+[ext_resource type="Script" uid="uid://dn58i31wv7fuj" path="res://src/battle/battle_ui.gd" id="4_battleui"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_player"]
+radius = 30.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_detector"]
+radius = 80.0
+
+[node name="GameWorld" type="Node2D" unique_id=613100712]
+script = ExtResource("1_baselevel")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1964294963]
+
+[node name="EnemySpawnRoot" type="Node2D" parent="." unique_id=2056746755]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1555991402]
+position = Vector2(200, 540)
+script = ExtResource("2_player")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=799884413]
+scale = Vector2(3, 3)
+sprite_frames = ExtResource("3_wbbl4")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=321544401]
+shape = SubResource("CircleShape2D_player")
+
+[node name="EnemyDetector" type="Area2D" parent="Player" unique_id=1219874677]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/EnemyDetector" unique_id=1713073613]
+shape = SubResource("CircleShape2D_detector")
+
+[node name="HurtFlashTimer" type="Timer" parent="Player" unique_id=1840770140]
+wait_time = 0.1
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=363567838]
+position = Vector2(960, 540)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=204609941]
+layer = 10
+script = ExtResource("3_hud")
+
+[node name="BattleUI" type="CanvasLayer" parent="." unique_id=1206869627]
+layer = 20
+script = ExtResource("4_battleui")

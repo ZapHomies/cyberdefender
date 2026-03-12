@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c724okmr7mshf"]
+
+[ext_resource type="Texture2D" uid="uid://byer6a0t8x556" path="res://assets/sprites/characters/enemies/worm/worm_attack.png" id="1_6rcd4"]
+[ext_resource type="Texture2D" uid="uid://06j0558iah4s" path="res://assets/sprites/characters/enemies/worm/worm_death.png" id="2_buk87"]
+[ext_resource type="Texture2D" uid="uid://c3jhfgaicg2dj" path="res://assets/sprites/characters/enemies/worm/worm_hurt.png" id="3_m8b2t"]
+[ext_resource type="Texture2D" uid="uid://bhhfu555o8q56" path="res://assets/sprites/characters/enemies/worm/worm_idle.png" id="4_cm85p"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6rcd4")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_buk87")
+}],
+"loop": false,
+"name": &"death",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_m8b2t")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_cm85p")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]

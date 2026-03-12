@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bekt6ft6k5s8x"]
+
+[ext_resource type="Texture2D" uid="uid://c102avjptesad" path="res://assets/sprites/characters/enemies/spyware/spyware_attack.png" id="1_ghljk"]
+[ext_resource type="Texture2D" uid="uid://bh31xqke6yt60" path="res://assets/sprites/characters/enemies/spyware/spyware_death.png" id="2_liikv"]
+[ext_resource type="Texture2D" uid="uid://dei6b2vphpv3w" path="res://assets/sprites/characters/enemies/spyware/spyware_hurt.png" id="3_lx0ie"]
+[ext_resource type="Texture2D" uid="uid://c3uvrem30cqyw" path="res://assets/sprites/characters/enemies/spyware/spyware_idle.png" id="4_xpcl3"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ghljk")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_liikv")
+}],
+"loop": false,
+"name": &"death",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_lx0ie")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_xpcl3")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]

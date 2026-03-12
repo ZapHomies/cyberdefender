@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bkp67rdfycnuo"]
+
+[ext_resource type="Script" uid="uid://b0m4740kii3k5" path="res://src/entities/enemies/types/worm.gd" id="1_worm"]
+[ext_resource type="SpriteFrames" uid="uid://c724okmr7mshf" path="res://assets/sprites/characters/enemies/worm/worm_frames.tres" id="2_8t68s"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_body"]
+radius = 30.0
+height = 80.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_detect"]
+radius = 70.0
+
+[node name="Worm" type="CharacterBody2D" unique_id=1669041005]
+script = ExtResource("1_worm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1133373369]
+scale = Vector2(2.5, 2.5)
+sprite_frames = ExtResource("2_8t68s")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=556194711]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_body")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=580505717]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=1217389049]
+shape = SubResource("CircleShape2D_detect")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1642882797]
+offset_left = -60.0
+offset_top = -80.0
+offset_right = 60.0
+offset_bottom = -68.0
+max_value = 250.0
+value = 250.0
+show_percentage = false
+
+[node name="NameLabel" type="Label" parent="." unique_id=1966573965]
+offset_left = -70.0
+offset_top = -100.0
+offset_right = 70.0
+offset_bottom = -82.0
+text = "Worm"
+horizontal_alignment = 1

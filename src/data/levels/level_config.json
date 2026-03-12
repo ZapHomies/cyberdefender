@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "total_levels": 10,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Network Gateway",
+      "description": "Gerbang awal dunia digital. Malware berkeliaran bebas di sini.",
+      "background": "bg_network",
+      "bgm": "adventure",
+      "enemy_sequence": ["malware", "malware", "malware", "spyware", "malware"],
+      "boss": "",
+      "completion_score": 500,
+      "unlock_requirement": 0
+    },
+    {
+      "id": 2,
+      "name": "Data Center Terinfeksi",
+      "description": "Pusat data yang diserang Spyware. Hati-hati dengan yang tersembunyi!",
+      "background": "bg_datacenter",
+      "bgm": "adventure",
+      "enemy_sequence": ["malware", "spyware", "malware", "spyware", "spyware"],
+      "boss": "",
+      "completion_score": 750,
+      "unlock_requirement": 500
+    },
+    {
+      "id": 3,
+      "name": "Trojan Stronghold",
+      "description": "Benteng Trojan Horse. Jangan percaya penampilan luar!",
+      "background": "bg_fortress",
+      "bgm": "adventure",
+      "enemy_sequence": ["spyware", "trojan", "malware", "trojan"],
+      "boss": "trojan",
+      "completion_score": 1000,
+      "unlock_requirement": 1250
+    },
+    {
+      "id": 4,
+      "name": "Worm Tunnel",
+      "description": "Terowongan jaringan yang dijangkiti Worm. Bergerak cepat!",
+      "background": "bg_tunnel",
+      "bgm": "adventure",
+      "enemy_sequence": ["worm", "malware", "worm", "spyware", "worm"],
+      "boss": "",
+      "completion_score": 1200,
+      "unlock_requirement": 2250
+    },
+    {
+      "id": 5,
+      "name": "Cyber Wasteland",
+      "description": "Wilayah yang sudah hancur oleh serangan siber. Level setengah jalan!",
+      "background": "bg_wasteland",
+      "bgm": "adventure",
+      "enemy_sequence": ["trojan", "worm", "spyware", "trojan", "worm"],
+      "boss": "spyware",
+      "completion_score": 1500,
+      "unlock_requirement": 3450
+    },
+    {
+      "id": 6,
+      "name": "Encrypted Zone",
+      "description": "Area yang dikunci dengan enkripsi jahat. Level kesulitan meningkat!",
+      "background": "bg_encrypted",
+      "bgm": "adventure",
+      "enemy_sequence": ["worm", "trojan", "worm", "trojan"],
+      "boss": "trojan",
+      "completion_score": 2000,
+      "unlock_requirement": 4950
+    },
+    {
+      "id": 7,
+      "name": "Server Farm Siege",
+      "description": "Farm server yang dikepung. Musuh semakin kuat!",
+      "background": "bg_server",
+      "bgm": "adventure",
+      "enemy_sequence": ["worm", "trojan", "worm", "worm", "trojan"],
+      "boss": "worm",
+      "completion_score": 2500,
+      "unlock_requirement": 6950
+    },
+    {
+      "id": 8,
+      "name": "Ransomware Outpost",
+      "description": "Pos terdepan markas Ransomware. Persiapkan dirimu!",
+      "background": "bg_outpost",
+      "bgm": "adventure",
+      "enemy_sequence": ["trojan", "worm", "trojan", "worm", "trojan"],
+      "boss": "worm",
+      "completion_score": 3000,
+      "unlock_requirement": 9450
+    },
+    {
+      "id": 9,
+      "name": "Virus Command Center",
+      "description": "Pusat komando seluruh virus. Pertahanan last line!",
+      "background": "bg_command",
+      "bgm": "boss",
+      "enemy_sequence": ["worm", "trojan", "worm", "trojan", "worm"],
+      "boss": "trojan",
+      "completion_score": 4000,
+      "unlock_requirement": 12450
+    },
+    {
+      "id": 10,
+      "name": "Ransomware HQ — Final Battle",
+      "description": "Pertarungan terakhir! Kalahkan Ransomware dan selamatkan dunia digital!",
+      "background": "bg_final_boss",
+      "bgm": "boss",
+      "enemy_sequence": ["worm", "trojan", "worm"],
+      "boss": "ransomware",
+      "is_final": true,
+      "completion_score": 5000,
+      "unlock_requirement": 16450
+    }
+  ]
+}

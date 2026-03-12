@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "enemies": [
+    {
+      "id": "malware",
+      "name": "Malware",
+      "type": "MALWARE",
+      "difficulty": "EASY",
+      "description": "Virus dasar yang menginfeksi file sistem. Paling mudah dikalahkan dengan pengetahuan dasar pemrograman.",
+      "lore": "Malware adalah anak buah Ransomware yang paling lemah. Tersebar di mana-mana di Network Gateway.",
+      "stats": {
+        "max_hp": 100,
+        "attack_damage": 15,
+        "defense": 3,
+        "reward_score": 100,
+        "reward_exp": 50
+      },
+      "visual": {
+        "color_primary": "#CC1111",
+        "color_secondary": "#880000",
+        "scale": 1.0,
+        "idle_speed": 1.0
+      },
+      "quiz": {
+        "category": "programming_basics",
+        "difficulty": "easy",
+        "questions_to_defeat": 2
+      },
+      "special_ability": "glitch_effect"
+    },
+    {
+      "id": "spyware",
+      "name": "Spyware",
+      "type": "SPYWARE",
+      "difficulty": "MEDIUM",
+      "description": "Virus pengelak yang mencuri data diam-diam. Setengah transparan dan sulit terlihat.",
+      "lore": "Spyware bersembunyi di bayang-bayang sistem, mencuri informasi berharga tanpa diketahui pengguna.",
+      "stats": {
+        "max_hp": 150,
+        "attack_damage": 20,
+        "defense": 5,
+        "reward_score": 200,
+        "reward_exp": 80
+      },
+      "visual": {
+        "color_primary": "#9900CC",
+        "color_secondary": "#550077",
+        "scale": 1.0,
+        "idle_speed": 1.2
+      },
+      "quiz": {
+        "category": "cybersecurity",
+        "difficulty": "medium",
+        "questions_to_defeat": 3
+      },
+      "special_ability": "cloak_flicker"
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan Horse",
+      "type": "TROJAN",
+      "difficulty": "HARD",
+      "description": "Menyamar sebagai program berguna. True form terungkap saat battle dimulai.",
+      "lore": "Seperti kuda troya, virus ini menyembunyikan niatnya. Terlihat tidak berbahaya hingga terlambat.",
+      "stats": {
+        "max_hp": 200,
+        "attack_damage": 25,
+        "defense": 8,
+        "reward_score": 350,
+        "reward_exp": 120
+      },
+      "visual": {
+        "color_primary": "#E69900",
+        "color_secondary": "#994400",
+        "scale": 1.1,
+        "idle_speed": 0.8
+      },
+      "quiz": {
+        "category": "networking",
+        "difficulty": "hard",
+        "questions_to_defeat": 4
+      },
+      "special_ability": "disguise_reveal"
+    },
+    {
+      "id": "worm",
+      "name": "Worm",
+      "type": "WORM",
+      "difficulty": "EXPERT",
+      "description": "Menyebar mandiri melalui jaringan dan bisa mereplikasi diri saat HP rendah.",
+      "lore": "Worm bergerak melalui jaringan seperti cacing, menggandakan diri dan menyebar ke setiap sudut sistem.",
+      "stats": {
+        "max_hp": 250,
+        "attack_damage": 30,
+        "defense": 10,
+        "reward_score": 500,
+        "reward_exp": 180
+      },
+      "visual": {
+        "color_primary": "#00BB44",
+        "color_secondary": "#006622",
+        "scale": 1.2,
+        "idle_speed": 1.5
+      },
+      "quiz": {
+        "category": "os_fundamentals",
+        "difficulty": "hard",
+        "questions_to_defeat": 4
+      },
+      "special_ability": "self_replicate"
+    },
+    {
+      "id": "ransomware",
+      "name": "Ransomware",
+      "type": "RANSOMWARE",
+      "difficulty": "BOSS",
+      "description": "Boss final yang mengenkripsi semua data. Aktifkan Rage Mode saat HP di bawah 30%.",
+      "lore": "Pemimpin tertinggi kelompok virus. Ransomware telah mengunci seluruh dunia digital dan meminta tebusan.",
+      "stats": {
+        "max_hp": 300,
+        "attack_damage": 35,
+        "defense": 15,
+        "reward_score": 1000,
+        "reward_exp": 300
+      },
+      "visual": {
+        "color_primary": "#FF0044",
+        "color_secondary": "#880022",
+        "scale": 1.5,
+        "idle_speed": 0.7
+      },
+      "quiz": {
+        "category": "cybersecurity",
+        "difficulty": "expert",
+        "questions_to_defeat": 5
+      },
+      "special_ability": "rage_mode",
+      "rage_threshold": 0.3
+    }
+  ]
+}

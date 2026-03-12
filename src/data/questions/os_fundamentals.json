@@ -1,0 +1,201 @@
+{
+  "category": "os_fundamentals",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "os_001",
+      "question": "Apa fungsi utama Sistem Operasi (OS)?",
+      "options": [
+        "Hanya menampilkan antarmuka grafis untuk pengguna",
+        "Mengelola hardware, software, dan sumber daya komputer serta menyediakan layanan untuk program",
+        "Menyimpan semua file pengguna di hard disk",
+        "Menghubungkan komputer ke internet"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "OS adalah perangkat lunak sistem yang mengelola hardware komputer dan sumber daya perangkat lunak, serta menyediakan layanan umum untuk program komputer."
+    },
+    {
+      "id": "os_002",
+      "question": "Apa itu kernel dalam Sistem Operasi?",
+      "options": [
+        "Antarmuka pengguna grafis OS",
+        "Program yang mengelola input/output dari perangkat lunak",
+        "Inti OS yang memiliki kontrol penuh atas hardware dan mengelola proses, memori, dan I/O",
+        "Driver untuk perangkat keras eksternal"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "Kernel adalah inti dari sistem operasi yang berjalan dengan hak istimewa penuh, mengelola CPU, memori, dan operasi I/O, serta menjembatani hardware dengan software."
+    },
+    {
+      "id": "os_003",
+      "question": "Apa perbedaan antara RAM dan ROM?",
+      "options": [
+        "RAM lebih mahal dari ROM; keduanya bersifat permanen",
+        "RAM adalah memori sementara (volatile) yang hilang saat mati, ROM adalah memori permanen yang tidak terhapus",
+        "ROM untuk program, RAM untuk data pengguna",
+        "RAM lebih kecil kapasitasnya dari ROM"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "RAM (Random Access Memory) bersifat volatile — data hilang saat komputer dimatikan. ROM (Read-Only Memory) bersifat non-volatile — data permanen, berisi firmware/BIOS."
+    },
+    {
+      "id": "os_004",
+      "question": "Apa itu Process dalam konteks Sistem Operasi?",
+      "options": [
+        "File yang tersimpan di hard drive",
+        "Koneksi jaringan yang aktif",
+        "Program yang sedang dieksekusi beserta resource yang dibutuhkan (memori, CPU time, dll)",
+        "Driver perangkat keras"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "Process adalah instance program yang sedang berjalan. Satu program bisa menghasilkan beberapa process. Setiap process memiliki memori sendiri, state, dan CPU time."
+    },
+    {
+      "id": "os_005",
+      "question": "Apa itu Virtual Memory?",
+      "options": [
+        "Memori yang ada di cloud",
+        "Teknik yang menggunakan ruang hard disk sebagai ekstensi RAM ketika RAM penuh",
+        "RAM dengan kecepatan sangat tinggi",
+        "Memori yang dibagi antar beberapa komputer"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "Virtual Memory memungkinkan OS menggunakan sebagian hard disk (dalam Windows disebut 'page file') sebagai memori tambahan ketika RAM habis, meski jauh lebih lambat."
+    },
+    {
+      "id": "os_006",
+      "question": "Apa itu Deadlock dalam Sistem Operasi?",
+      "options": [
+        "OS yang crash karena virus",
+        "Kondisi di mana dua atau lebih proses saling menunggu resource yang dipegang oleh proses lain, sehingga keduanya tidak bisa berjalan",
+        "Komputer yang terlalu panas",
+        "Proses yang mengunakan terlalu banyak CPU"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Deadlock terjadi ketika proses A menunggu resource dari proses B, dan proses B menunggu resource dari proses A — keduanya terjebak menunggu selamanya."
+    },
+    {
+      "id": "os_007",
+      "question": "Apa perbedaan antara Thread dan Process?",
+      "options": [
+        "Thread dan Process adalah hal yang sama",
+        "Thread adalah unit eksekusi terkecil di dalam sebuah process; berbagi memori dengan thread lain dalam process yang sama",
+        "Process lebih ringan dari Thread",
+        "Thread hanya ada di sistem operasi Linux"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Process memiliki memori address space sendiri. Thread adalah 'lightweight process' yang berbagi memori dengan thread lain dalam satu process, lebih efisien untuk multitasking."
+    },
+    {
+      "id": "os_008",
+      "question": "Apa itu File System?",
+      "options": [
+        "Kumpulan file yang tersimpan di internet",
+        "Metode dan struktur data yang digunakan OS untuk mengontrol bagaimana data disimpan dan diambil dari media penyimpanan",
+        "Software untuk membuat dokumen",
+        "Sistem enkripsi file"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "File System mengatur bagaimana data disimpan di storage (HDD/SSD). Contoh: NTFS (Windows), ext4 (Linux), APFS (macOS), FAT32 (untuk flash drive)."
+    },
+    {
+      "id": "os_009",
+      "question": "Apa algoritma penjadwalan proses yang paling sederhana?",
+      "options": [
+        "Round Robin",
+        "Shortest Job First (SJF)",
+        "First Come First Served (FCFS)",
+        "Priority Scheduling"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "FCFS (First Come First Served) adalah algoritma paling sederhana — proses dieksekusi sesuai urutan kedatangan. Mudah dipahami tapi bisa menyebabkan 'convoy effect'."
+    },
+    {
+      "id": "os_010",
+      "question": "Apa itu system call?",
+      "options": [
+        "Panggilan telepon yang dibuat oleh OS",
+        "Mekanisme bagi program untuk meminta layanan dari kernel OS seperti membaca file atau membuat proses",
+        "Interupsi hardware ke CPU",
+        "Notifikasi error dari sistem"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "System call adalah antarmuka antara user space dan kernel space. Program menggunakan system call untuk meminta kernel melakukan operasi yang memerlukan hak istimewa (baca file, alokasi memori, dll)."
+    },
+    {
+      "id": "os_011",
+      "question": "Apa yang dimaksud dengan Context Switching?",
+      "options": [
+        "Ganti tampilan tema OS",
+        "Proses menyimpan state proses yang sedang berjalan dan memuat state proses lain agar CPU dapat beralih antar proses",
+        "Backup seluruh data sistem",
+        "Koneksi ke jaringan baru"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Context Switch terjadi saat OS menghentikan satu proses dan mulai menjalankan proses lain. OS menyimpan state (registers, PC, stack) proses lama dan memuat state proses baru."
+    },
+    {
+      "id": "os_012",
+      "question": "Apa itu Bootloader?",
+      "options": [
+        "Program yang mengelola koneksi internet",
+        "Software antivirus yang berjalan saat startup",
+        "Program kecil yang berjalan pertama kali saat komputer dihidupkan dan memuat OS ke RAM",
+        "Driver untuk perangkat USB"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "Bootloader (seperti GRUB untuk Linux) adalah program yang dimuat oleh firmware (BIOS/UEFI) dan bertanggung jawab memuat kernel OS ke dalam RAM untuk memulai sistem."
+    },
+    {
+      "id": "os_013",
+      "question": "Apa perbedaan antara Multiprogramming dan Multitasking?",
+      "options": [
+        "Multiprogramming untuk server, Multitasking untuk desktop",
+        "Multiprogramming menjaga beberapa program di memori untuk memaksimalkan CPU; Multitasking berbagi CPU cepat antar proses untuk responsivitas pengguna",
+        "Keduanya adalah istilah yang sama",
+        "Multitasking lebih tua dari Multiprogramming"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Multiprogramming memaksimalkan penggunaan CPU dengan menjalankan program lain saat satu program menunggu I/O. Multitasking (time-sharing) memberikan ilusi beberapa program berjalan bersamaan."
+    },
+    {
+      "id": "os_014",
+      "question": "Apa itu Semaphore dalam Sistem Operasi?",
+      "options": [
+        "Sinyal jaringan antar komputer",
+        "Variabel atau tipe data abstrak yang digunakan untuk mengontrol akses ke sumber daya bersama",
+        "Perintah terminal untuk mematikan proses",
+        "Protokol komunikasi antar OS"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Semaphore adalah mekanisme sinkronisasi yang mencegah race condition. Diperkenalkan oleh Dijkstra. Semaphore biner mirip mutex, semaphore counting bisa digunakan untuk resource pooling."
+    },
+    {
+      "id": "os_015",
+      "question": "Perintah terminal Linux mana yang digunakan untuk melihat proses yang sedang berjalan?",
+      "options": [
+        "ls -la",
+        "top atau ps aux",
+        "dir /processes",
+        "show running"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "'top' menampilkan proses real-time secara interaktif. 'ps aux' menampilkan snapshot semua proses. Keduanya adalah cara umum untuk monitoring proses di Linux."
+    }
+  ]
+}

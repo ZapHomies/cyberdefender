@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bm8ooifk0ioid"]
+
+[ext_resource type="Script" uid="uid://fggap08y6s2q" path="res://src/entities/enemies/types/spyware.gd" id="1_spyware"]
+[ext_resource type="SpriteFrames" uid="uid://bekt6ft6k5s8x" path="res://assets/sprites/characters/enemies/spyware/spyware_frames.tres" id="2_dxaj0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 45.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_detect"]
+radius = 55.0
+
+[node name="Spyware" type="CharacterBody2D" unique_id=139923015]
+script = ExtResource("1_spyware")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=219113988]
+modulate = Color(0.6, 0, 0.8, 0.6)
+scale = Vector2(2.5, 2.5)
+sprite_frames = ExtResource("2_dxaj0")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=485549884]
+shape = SubResource("CircleShape2D_body")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=293821295]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=2034255436]
+shape = SubResource("CircleShape2D_detect")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1768837060]
+offset_left = -45.0
+offset_top = -80.0
+offset_right = 45.0
+offset_bottom = -68.0
+max_value = 150.0
+value = 150.0
+show_percentage = false
+
+[node name="NameLabel" type="Label" parent="." unique_id=49949263]
+offset_left = -60.0
+offset_top = -98.0
+offset_right = 60.0
+offset_bottom = -80.0
+text = "Spyware"
+horizontal_alignment = 1

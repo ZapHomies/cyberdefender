@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cg81e5h2w4wxe"]
+
+[ext_resource type="Script" uid="uid://d01qd01yp415a" path="res://src/entities/enemies/types/ransomware.gd" id="1_ransomware"]
+[ext_resource type="SpriteFrames" uid="uid://dyuha56udlnac" path="res://assets/sprites/characters/enemies/ransomware/ransomware_frames.tres" id="2_wop3k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 75.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_detect"]
+radius = 90.0
+
+[node name="Ransomware" type="CharacterBody2D" unique_id=1908459171]
+script = ExtResource("1_ransomware")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=763875875]
+scale = Vector2(2.5, 2.5)
+sprite_frames = ExtResource("2_wop3k")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1420253527]
+shape = SubResource("CircleShape2D_body")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=1355796580]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=1551870886]
+shape = SubResource("CircleShape2D_detect")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=800756039]
+offset_left = -75.0
+offset_top = -110.0
+offset_right = 75.0
+offset_bottom = -96.0
+max_value = 300.0
+value = 300.0
+show_percentage = false
+
+[node name="NameLabel" type="Label" parent="." unique_id=837327000]
+offset_left = -90.0
+offset_top = -132.0
+offset_right = 90.0
+offset_bottom = -112.0
+text = "💀 RANSOMWARE"
+horizontal_alignment = 1

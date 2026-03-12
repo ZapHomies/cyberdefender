@@ -1,0 +1,201 @@
+{
+  "category": "networking",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "nw_001",
+      "question": "Apa kepanjangan dari IP dan apa fungsinya?",
+      "options": [
+        "Internet Protocol — aturan untuk mengirim data antar jaringan dengan alamat unik",
+        "Internal Processor — chip utama komputer",
+        "Interface Program — antarmuka pengguna",
+        "Integrated Platform — platform komputasi terpadu"
+      ],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation": "IP (Internet Protocol) adalah aturan yang mengatur pengiriman data antar perangkat di jaringan. Setiap perangkat memiliki IP address sebagai pengenal unik."
+    },
+    {
+      "id": "nw_002",
+      "question": "Berapa jumlah bit yang digunakan oleh IPv4?",
+      "options": [
+        "16 bit",
+        "32 bit",
+        "64 bit",
+        "128 bit"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "IPv4 menggunakan 32-bit address, memberikan sekitar 4,3 miliar alamat unik (2^32). Karena keterbatasan ini, IPv6 dengan 128-bit dikembangkan."
+    },
+    {
+      "id": "nw_003",
+      "question": "Apa fungsi protokol DNS (Domain Name System)?",
+      "options": [
+        "Mengenkripsi data yang dikirim melalui internet",
+        "Menerjemahkan nama domain (google.com) menjadi alamat IP",
+        "Mengontrol kecepatan download internet",
+        "Memblokir website berbahaya secara otomatis"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "DNS berfungsi sebagai 'buku telepon' internet — menerjemahkan nama domain yang mudah diingat (google.com) menjadi alamat IP (142.250.x.x) yang digunakan komputer."
+    },
+    {
+      "id": "nw_004",
+      "question": "Apa perbedaan TCP dan UDP?",
+      "options": [
+        "TCP lebih cepat tapi tidak handal; UDP lebih lambat tapi handal",
+        "TCP memastikan pengiriman data dengan acknowledgment; UDP lebih cepat tapi tanpa jaminan pengiriman",
+        "TCP untuk jaringan kabel; UDP untuk jaringan nirkabel",
+        "TCP dan UDP adalah protokol yang sama"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "TCP (Transmission Control Protocol) handal dengan acknowledgment dan error correction — cocok untuk web/email. UDP (User Datagram Protocol) cepat tanpa jaminan — cocok untuk video streaming/gaming."
+    },
+    {
+      "id": "nw_005",
+      "question": "Apa topologi jaringan yang paling umum digunakan di kantor modern?",
+      "options": [
+        "Topologi Bus",
+        "Topologi Ring",
+        "Topologi Star",
+        "Topologi Mesh"
+      ],
+      "correct_index": 2,
+      "difficulty": "easy",
+      "explanation": "Topologi Star adalah yang paling umum — semua perangkat terhubung ke satu switch/hub pusat. Mudah dikonfigurasi, dan kegagalan satu node tidak memengaruhi yang lain."
+    },
+    {
+      "id": "nw_006",
+      "question": "Apa itu MAC Address?",
+      "options": [
+        "Alamat IP dari komputer Apple Mac",
+        "Identifikasi unik yang ditugaskan ke network interface card (NIC) oleh produsen hardware",
+        "Konfigurasi jaringan yang tersimpan di router",
+        "Protokol enkripsi untuk Wi-Fi"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "MAC (Media Access Control) Address adalah identifikasi hardware 48-bit yang tertanam di network card. Format: XX:XX:XX:XX:XX:XX dalam heksadesimal."
+    },
+    {
+      "id": "nw_007",
+      "question": "Port berapa yang digunakan oleh protokol HTTPS secara default?",
+      "options": [
+        "Port 21",
+        "Port 80",
+        "Port 443",
+        "Port 8080"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "HTTPS menggunakan port 443. HTTP menggunakan port 80. FTP menggunakan port 21. Mengetahui port standar penting untuk konfigurasi firewall."
+    },
+    {
+      "id": "nw_008",
+      "question": "Apa fungsi DHCP (Dynamic Host Configuration Protocol)?",
+      "options": [
+        "Mengenkripsi komunikasi jaringan",
+        "Secara otomatis menetapkan alamat IP ke perangkat yang terhubung ke jaringan",
+        "Memblokir koneksi tidak sah ke jaringan",
+        "Mengoptimalkan rute data di internet"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "DHCP secara otomatis memberikan IP address, subnet mask, gateway, dan DNS ke perangkat baru yang terhubung ke jaringan, sehingga tidak perlu konfigurasi manual."
+    },
+    {
+      "id": "nw_009",
+      "question": "Apa itu VPN (Virtual Private Network)?",
+      "options": [
+        "Jaringan super cepat untuk gaming",
+        "Teknologi yang membuat terowongan enkripsi antara perangkat dan server, menyembunyikan aktivitas internet",
+        "Router nirkabel yang diperkuat",
+        "Protokol backup data ke cloud"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "VPN membuat 'terowongan' terenkripsi antara perangkat Anda dan server VPN, menyembunyikan IP asli, mengenkripsi traffic, dan memungkinkan akses konten yang diblokir."
+    },
+    {
+      "id": "nw_010",
+      "question": "Dalam model OSI, di layer manakah Switch bekerja?",
+      "options": [
+        "Layer 1 — Physical",
+        "Layer 2 — Data Link",
+        "Layer 3 — Network",
+        "Layer 4 — Transport"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Switch bekerja di Layer 2 (Data Link) OSI model menggunakan MAC address untuk memforward frame ke port yang benar. Router bekerja di Layer 3 menggunakan IP address."
+    },
+    {
+      "id": "nw_011",
+      "question": "Apa itu subnet mask dan mengapa diperlukan?",
+      "options": [
+        "Password untuk mengakses jaringan Wi-Fi",
+        "Angka yang memisahkan bagian network dan host dari IP address untuk menentukan batas jaringan",
+        "Kecepatan maksimum transfer data jaringan",
+        "Nama dari topologi jaringan baru"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Subnet mask (contoh: 255.255.255.0) menentukan bagian mana dari IP address yang merupakan network ID dan bagian mana yang merupakan host ID dalam jaringan."
+    },
+    {
+      "id": "nw_012",
+      "question": "Apa itu protokol ARP (Address Resolution Protocol)?",
+      "options": [
+        "Protokol untuk mengenkripsi email",
+        "Protokol yang memetakan IP address ke MAC address di jaringan lokal",
+        "Protokol untuk transfer file yang aman",
+        "Protokol untuk autentikasi jaringan"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "ARP digunakan untuk menemukan MAC address yang sesuai dengan IP address di jaringan lokal (LAN). Komputer broadcast pertanyaan, perangkat yang memiliki IP tersebut membalas dengan MAC-nya."
+    },
+    {
+      "id": "nw_013",
+      "question": "Apa perbedaan LAN, WAN, dan MAN?",
+      "options": [
+        "Perbedaan kecepatan: LAN tercepat, WAN terlambat",
+        "LAN mencakup area kecil (gedung), MAN mencakup kota, WAN mencakup area yang lebih luas (negara/global)",
+        "Perbedaan protokol yang digunakan",
+        "Mereka adalah nama merek dari produsen jaringan berbeda"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "LAN (Local Area Network) = gedung/rumah. MAN (Metropolitan Area Network) = kota. WAN (Wide Area Network) = antar kota/negara. Internet adalah contoh WAN terbesar."
+    },
+    {
+      "id": "nw_014",
+      "question": "Apa yang dimaksud dengan latency dalam jaringan?",
+      "options": [
+        "Jumlah data yang bisa ditransfer per detik",
+        "Keterlambatan waktu yang diperlukan data untuk berpindah dari sumber ke tujuan",
+        "Ukuran maksimum paket data",
+        "Kecepatan pemrosesan router"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "Latency (latensi) adalah waktu tunda yang dibutuhkan data untuk berpindah dari pengirim ke penerima, diukur dalam millisecond (ms). Rendah lebih baik, terutama untuk gaming."
+    },
+    {
+      "id": "nw_015",
+      "question": "Protokol SMTP digunakan untuk?",
+      "options": [
+        "Mengakses website melalui browser",
+        "Mengirim email dari client ke server email",
+        "Transfer file antar server",
+        "Mengakses email dari server ke client"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "SMTP (Simple Mail Transfer Protocol) digunakan untuk mengirim email. Untuk menerima email, digunakan POP3 atau IMAP. SMTP menggunakan port 25, 465, atau 587."
+    }
+  ]
+}

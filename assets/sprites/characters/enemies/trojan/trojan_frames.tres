@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dg7k6rg4j83tk"]
+
+[ext_resource type="Texture2D" uid="uid://yu6bd664lsxt" path="res://assets/sprites/characters/enemies/trojan/trojan_attack.png" id="1_dylxp"]
+[ext_resource type="Texture2D" uid="uid://6qybfeld55kc" path="res://assets/sprites/characters/enemies/trojan/trojan_death.png" id="2_ru15f"]
+[ext_resource type="Texture2D" uid="uid://b6g5npjivg4yd" path="res://assets/sprites/characters/enemies/trojan/trojan_hurt.png" id="3_2knb1"]
+[ext_resource type="Texture2D" uid="uid://x27d717xuppr" path="res://assets/sprites/characters/enemies/trojan/trojan_idle.png" id="4_iussq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dylxp")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ru15f")
+}],
+"loop": false,
+"name": &"death",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_2knb1")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_iussq")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]

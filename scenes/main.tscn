@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cgg4a1p4xpxo5"]
+
+[ext_resource type="PackedScene" uid="uid://bq2vdxkcnpjdm" path="res://scenes/main_menu.tscn" id="1_main_menu"]
+
+[node name="Main" type="Node" unique_id=1543483386]
+
+[node name="MainMenuScene" parent="." unique_id=838111640 instance=ExtResource("1_main_menu")]
+layout_mode = 3
+anchors_preset = 15

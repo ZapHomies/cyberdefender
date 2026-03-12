@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dyuha56udlnac"]
+
+[ext_resource type="Texture2D" uid="uid://b53rq7k7x0p2a" path="res://assets/sprites/characters/enemies/ransomware/ransomware_attack.png" id="1_2g87j"]
+[ext_resource type="Texture2D" uid="uid://dukkmtijuai2c" path="res://assets/sprites/characters/enemies/ransomware/ransomware_death.png" id="2_65a0b"]
+[ext_resource type="Texture2D" uid="uid://c6k40fx2nnx81" path="res://assets/sprites/characters/enemies/ransomware/ransomware_hurt.png" id="3_3ysqk"]
+[ext_resource type="Texture2D" uid="uid://bmyqwbyiw886c" path="res://assets/sprites/characters/enemies/ransomware/ransomware_idle.png" id="4_gcdq6"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2g87j")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_65a0b")
+}],
+"loop": false,
+"name": &"death",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_3ysqk")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_gcdq6")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 6.0
+}]

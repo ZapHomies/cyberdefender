@@ -1,0 +1,201 @@
+{
+  "category": "programming_basics",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "pb_001",
+      "question": "Apa itu variabel dalam pemrograman?",
+      "options": [
+        "Tempat menyimpan data yang nilainya bisa berubah",
+        "Blok kode yang bisa dipanggil berulang kali",
+        "Struktur perulangan untuk mengulang kode",
+        "Tipe data untuk menyimpan angka desimal"
+      ],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation": "Variabel adalah lokasi memori yang diberi nama untuk menyimpan data yang nilainya dapat berubah selama program berjalan."
+    },
+    {
+      "id": "pb_002",
+      "question": "Apa output dari kode berikut?\nfor i in range(3):\n    print(i)",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "1, 2"
+      ],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation": "range(3) menghasilkan urutan 0, 1, 2. Perulangan for i in range(3) akan mencetak 0, lalu 1, lalu 2."
+    },
+    {
+      "id": "pb_003",
+      "question": "Manakah yang merupakan contoh tipe data INTEGER?",
+      "options": [
+        "3.14",
+        "\"Halo\"",
+        "42",
+        "True"
+      ],
+      "correct_index": 2,
+      "difficulty": "easy",
+      "explanation": "Integer adalah bilangan bulat tanpa desimal. 42 adalah integer. 3.14 adalah float, \"Halo\" adalah string, True adalah boolean."
+    },
+    {
+      "id": "pb_004",
+      "question": "Apa fungsi dari kondisi IF-ELSE dalam pemrograman?",
+      "options": [
+        "Mengulang kode beberapa kali",
+        "Menyimpan kumpulan data",
+        "Membuat keputusan berdasarkan kondisi tertentu",
+        "Mendefinisikan fungsi yang bisa dipanggil"
+      ],
+      "correct_index": 2,
+      "difficulty": "easy",
+      "explanation": "IF-ELSE adalah struktur kontrol yang memungkinkan program mengambil keputusan berbeda berdasarkan kondisi yang dievaluasi."
+    },
+    {
+      "id": "pb_005",
+      "question": "Apa itu Function (fungsi) dalam pemrograman?",
+      "options": [
+        "Variabel khusus untuk menyimpan angka",
+        "Blok kode yang dinamai dan bisa dipanggil berulang kali",
+        "Loop yang berjalan tanpa batas waktu",
+        "Operator matematika untuk pembagian"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "Function adalah blok kode yang dapat diidentifikasi dengan nama dan dipanggil berkali-kali untuk menghindari pengulangan kode (DRY principle)."
+    },
+    {
+      "id": "pb_006",
+      "question": "Dalam pemrograman, apa perbedaan Array dan Dictionary?",
+      "options": [
+        "Array menyimpan key-value, Dictionary menyimpan urutan",
+        "Array menyimpan urutan elemen berindeks, Dictionary menyimpan pasangan key-value",
+        "Keduanya sama persis",
+        "Array hanya untuk teks, Dictionary hanya untuk angka"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "Array menyimpan elemen dengan indeks numerik (0, 1, 2...). Dictionary menyimpan data dengan pasangan key-value seperti {\"nama\": \"Andi\"}."
+    },
+    {
+      "id": "pb_007",
+      "question": "Apa yang dimaksud dengan RECURSION?",
+      "options": [
+        "Loop yang berjalan mundur",
+        "Fungsi yang memanggil dirinya sendiri",
+        "Variabel yang nilainya negatif",
+        "Kondisi yang selalu bernilai True"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "Recursion adalah teknik di mana sebuah fungsi memanggil dirinya sendiri. Harus ada base case untuk menghentikan perulangan."
+    },
+    {
+      "id": "pb_008",
+      "question": "Apa kepanjangan dari OOP?",
+      "options": [
+        "Open Object Programming",
+        "Object Oriented Programming",
+        "Output Oriented Processing",
+        "Optimized Object Protocol"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "OOP (Object Oriented Programming) adalah paradigma pemrograman berdasarkan konsep 'objek' yang memiliki data (atribut) dan perilaku (metode)."
+    },
+    {
+      "id": "pb_009",
+      "question": "Apa itu inheritance (pewarisan) dalam OOP?",
+      "options": [
+        "Membatasi akses ke variabel private",
+        "Membuat objek dari sebuah class",
+        "Class baru mewarisi properti dan metode dari class induk",
+        "Menggabungkan dua class menjadi satu"
+      ],
+      "correct_index": 2,
+      "difficulty": "medium",
+      "explanation": "Inheritance memungkinkan class child untuk mewarisi atribut dan method dari class parent, sehingga kode bisa digunakan ulang."
+    },
+    {
+      "id": "pb_010",
+      "question": "Apa yang dilakukan operator modulo (%) dalam matematika pemrograman?",
+      "options": [
+        "Membagi dua angka dan mengembalikan hasil bagi",
+        "Memangkatkan suatu angka",
+        "Mengembalikan sisa pembagian dua angka",
+        "Mengalikan dua angka"
+      ],
+      "correct_index": 2,
+      "difficulty": "easy",
+      "explanation": "Operator modulo (%) mengembalikan sisa dari pembagian. Contoh: 10 % 3 = 1, karena 10 / 3 = 3 sisa 1."
+    },
+    {
+      "id": "pb_011",
+      "question": "Apa perbedaan antara COMPILER dan INTERPRETER?",
+      "options": [
+        "Compiler membaca baris per baris, Interpreter menerjemahkan semua sekaligus",
+        "Compiler menerjemahkan seluruh kode sekaligus, Interpreter membaca dan mengeksekusi baris per baris",
+        "Keduanya melakukan hal yang sama persis",
+        "Compiler hanya untuk Python, Interpreter hanya untuk C"
+      ],
+      "correct_index": 1,
+      "difficulty": "medium",
+      "explanation": "Compiler menerjemahkan seluruh source code ke machine code sebelum dijalankan (C, C++). Interpreter membaca dan mengeksekusi baris per baris (Python, JavaScript)."
+    },
+    {
+      "id": "pb_012",
+      "question": "Stack Overflow Error paling sering disebabkan oleh?",
+      "options": [
+        "Variabel yang nilainya terlalu besar",
+        "Recursion tanpa base case yang menyebabkan infinite loop",
+        "Penggunaan karakter ilegal dalam nama variabel",
+        "Koneksi internet yang buruk"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "Stack Overflow terjadi ketika call stack memori penuh, paling umum karena fungsi rekursif yang tidak punya base case sehingga never-ending."
+    },
+    {
+      "id": "pb_013",
+      "question": "Apa itu Git dalam pengembangan perangkat lunak?",
+      "options": [
+        "Framework untuk membangun website",
+        "Sistem kontrol versi terdistribusi untuk melacak perubahan kode",
+        "Database untuk menyimpan data pengguna",
+        "Bahasa pemrograman untuk AI"
+      ],
+      "correct_index": 1,
+      "difficulty": "easy",
+      "explanation": "Git adalah sistem version control terdistribusi (DVCS) yang membantu developer melacak perubahan kode, berkolaborasi, dan kembali ke versi sebelumnya."
+    },
+    {
+      "id": "pb_014",
+      "question": "Apa itu API (Application Programming Interface)?",
+      "options": [
+        "Antarmuka visual untuk pengguna",
+        "Sistem operasi untuk mobile",
+        "Sekumpulan aturan yang memungkinkan aplikasi berkomunikasi satu sama lain",
+        "Bahasa markup untuk halaman web"
+      ],
+      "correct_index": 2,
+      "difficulty": "easy",
+      "explanation": "API adalah antarmuka yang mendefinisikan cara aplikasi berkomunikasi. Misalnya, aplikasi cuaca menggunakan API untuk mendapatkan data cuaca dari server."
+    },
+    {
+      "id": "pb_015",
+      "question": "Apa yang dimaksud dengan Big O Notation O(n²)?",
+      "options": [
+        "Algoritma berjalan dalam waktu konstan",
+        "Algoritma waktu eksekusinya proporsional dengan kuadrat ukuran input",
+        "Algoritma yang hanya membutuhkan satu langkah",
+        "Algoritma dengan memori yang sangat besar"
+      ],
+      "correct_index": 1,
+      "difficulty": "hard",
+      "explanation": "O(n²) berarti kompleksitas kuadratik. Jika input 10 elemen butuh 100 operasi, input 100 elemen butuh 10.000 operasi. Contoh: nested loop."
+    }
+  ]
+}

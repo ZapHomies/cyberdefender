@@ -1,0 +1,59 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bqfy32l4n8v44"]
+
+[ext_resource type="Texture2D" uid="uid://ccmu0k0qeenv" path="res://assets/sprites/characters/guardian/guardian_attack.png" id="1_nrvff"]
+[ext_resource type="Texture2D" uid="uid://gdypx2sr6l4q" path="res://assets/sprites/characters/guardian/guardian_death.png" id="2_7qsnm"]
+[ext_resource type="Texture2D" uid="uid://k734rm22h2gp" path="res://assets/sprites/characters/guardian/guardian_hurt.png" id="3_jmwee"]
+[ext_resource type="Texture2D" uid="uid://c1n4rcnbag0y7" path="res://assets/sprites/characters/guardian/guardian_idle.png" id="4_fnj8b"]
+[ext_resource type="Texture2D" uid="uid://cyx3olbbbrma4" path="res://assets/sprites/characters/guardian/guardian_run.png" id="5_jt4y0"]
+[ext_resource type="Texture2D" uid="uid://bxjq87moxvjh" path="res://assets/sprites/characters/guardian/guardian_victory.png" id="6_mqp8r"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nrvff")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_7qsnm")
+}],
+"loop": false,
+"name": &"death",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_jmwee")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_fnj8b")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_jt4y0")
+}],
+"loop": true,
+"name": &"run",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_mqp8r")
+}],
+"loop": false,
+"name": &"victory",
+"speed": 8.0
+}]
